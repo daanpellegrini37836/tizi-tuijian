@@ -26,7 +26,7 @@
 
 ### 已有Clash等客户端
 
-先确认机场能够提供匹配的订阅格式与当前节点权限。边缘节点、光年梯、飞天猪可按历史套餐作为候选线索，但价格和客户端适配需要再确认。工具选择见 [梯子软件对比](https://github.com/daanpellegrini37836/tizi-tools)。
+先确认机场能够提供匹配的订阅格式与当前节点权限。边缘节点、光年梯、飞天猪可按历史套餐作为候选线索，但价格和客户端适配需要再确认。工具选择见 [梯子软件对比](https://github.com/daanpellegrini37836/tizi-tuijian/tree/main/articles/tizi-tools)。
 
 ### 预算低、流量少
 
@@ -66,7 +66,7 @@
 4. 经官方来源安装，获取自己的账号或配置。
 5. 验证真实任务与连接路径，再比较长期付款。
 
-详细操作见 [怎么挂梯子](https://github.com/daanpellegrini37836/how-to-tizi)、[电脑梯子](https://github.com/daanpellegrini37836/windows-tizi) 和 [手机梯子](https://github.com/daanpellegrini37836/mobile-tizi)。
+详细操作见 [怎么挂梯子](https://github.com/daanpellegrini37836/tizi-tuijian/tree/main/articles/how-to-tizi)、[电脑梯子](https://github.com/daanpellegrini37836/tizi-tuijian/tree/main/articles/windows-tizi) 和 [手机梯子](https://github.com/daanpellegrini37836/tizi-tuijian/tree/main/articles/mobile-tizi)。
 
 ## 常见问题
 
@@ -80,8 +80,19 @@
 
 ### 要不要直接自建？
 
-自建需要承担服务器、流量、配置、更新和恢复成本。先看 [梯子VPS预算与选型](https://github.com/daanpellegrini37836/tizi-vps)，再决定是否愿意维护。
+自建需要承担服务器、流量、配置、更新和恢复成本。先看 [梯子VPS预算与选型](https://github.com/daanpellegrini37836/tizi-tuijian/tree/main/articles/tizi-vps)，再决定是否愿意维护。
 
 ## 来源与推广说明
 
 来源见 [SOURCES.md](SOURCES.md)。本文没有测速、解锁和持续性实测。推广入口使用既有AFF短链及本仓库来源参数；官方普通链接、客户端和服务权限分别标明。
+
+## 梯子专题文章
+
+以下文章按独立目录发布，可直接阅读：
+
+- [梯子软件哪个好？电脑和手机的梯子工具与官方下载对比](articles/tizi-tools)
+- [梯子节点怎么选？地区、延迟和订阅入门](articles/tizi-node)
+- [怎么挂梯子？从选择客户端到验证连接](articles/how-to-tizi)
+- [电脑梯子怎么用？Windows安装、导入和连接教程](articles/windows-tizi)
+- [手机梯子怎么选？安卓和苹果使用指南](articles/mobile-tizi)
+- [梯子 VPS 推荐：自建需要什么配置和预算](articles/tizi-vps)
